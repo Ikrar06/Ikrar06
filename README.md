@@ -1,57 +1,31 @@
 # Ikrar Gempur Tirani
 
-**Informatics Engineering Student — AI / Machine Learning**  ·  Makassar, Indonesia
+AI Engineer who takes work from data and training to a deployed product.<br>
+Part-time at Pokja AI, LTDKA Universitas Hasanuddin, and final-year Informatics Engineering student in Makassar, Indonesia.
 
-<a href="https://ikrar.dev"><img src="https://img.shields.io/badge/Portfolio-0099FF?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/ikrar-gempur-tirani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://huggingface.co/ikrarrr"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
-<a href="mailto:ikrargempurtrn@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+[Portfolio](https://ikrar.dev) · [LinkedIn](https://www.linkedin.com/in/ikrargempurtirani/) · [Hugging Face](https://huggingface.co/ikrarrr) · [Email](mailto:ikrargempurtrn@gmail.com)
 
-> I build **NLP and retrieval-augmented generation systems** — owning the pipeline from data and model training through to deployment and serving.
+### Now
 
-Informatics Engineering student (AI track) at **Universitas Hasanuddin**, focused on LLM applications and applied machine learning. Five years of design and creative-team leadership shape how I build: user-centered and well-documented.
+- **University academic assistant.** Answers questions from institutional documents, many of them scanned. Three-tier OCR, Qdrant, BGE reranking, and Qwen3-VL-8B on vLLM, behind a six-layer safety and routing pipeline. In development.
+- **[Sulo](https://github.com/Ikrar06/sulo).** Study companion for Universitas Hasanuddin students, on Chrome, Edge, Android, and iPhone.<br>
+  ![Sulo downloads](https://img.shields.io/github/downloads/Ikrar06/sulo/total?style=flat-square&label=downloads&color=ff5a2a)
 
-### Currently
+### Selected work
 
-- Building a **production RAG assistant** for Universitas Hasanuddin — LlamaIndex · Qdrant · vLLM · FastAPI, with role-based access and semantic caching
-- Leading **Creative Media at GDGoC UNHAS** — organizing developer community events and driving the division's visual content
+| Project | What it does | Built with |
+|---|---|---|
+| [Sulo](https://github.com/Ikrar06/sulo) | Tasks, deadlines, attendance, and the academic calendar in one place. One shared core, three apps. | TypeScript, React, Capacitor, Kotlin, Swift |
+| [NYC 311 pattern mining](https://github.com/Ikrar06/nyc-311-data-mining) | Finds complaints that cluster in the same building across 21.3M records, checked against 11M housing violations. | Python, Polars, FP-Growth, scikit-learn |
+| [agent-hub](https://github.com/Ikrar06/agent-hub) | Multi-agent coding pipeline on local models. Each run works in its own Git worktree and stops at gates for a person. | Node.js, OpenCode, llama.cpp, VS Code |
+| [Fake review simulation](https://github.com/Ikrar06/fake-review-abm-llm) | Measures how fake reviews move shoppers, using LLM personas in an agent-based market. | MESA, Llama 3.1 8B |
+| [Smartfarm Tonasa](https://github.com/Ikrar06/smartfarm-tonasa) | Greenhouse monitoring that gives recommendations with their reasons. | Python, React, Supabase, ESP32 |
+| [Self-driving car](https://github.com/Ikrar06/self-driving-car-rl) | DQN and PPO agents learning side by side on tracks you draw. | PyTorch, Pygame |
 
-### Tech
+### Tools I use most
 
-**ML & Data**
+**AI and data** Python, PyTorch, Hugging Face, vLLM, LlamaIndex, Qdrant, Polars, scikit-learn<br>
+**Product** TypeScript, Next.js, React, FastAPI, PostgreSQL, Redis, Docker<br>
+**Design** Figma, Illustrator, Photoshop, After Effects
 
-![ML](https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,matlab&theme=dark)
-
-**LLM / RAG**
-
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-0A2540?style=flat-square)
-![Qdrant](https://img.shields.io/badge/Qdrant-0A2540?style=flat-square&logo=qdrant&logoColor=white)
-![vLLM](https://img.shields.io/badge/vLLM-0A2540?style=flat-square)
-![BGE Reranker](https://img.shields.io/badge/BGE_Reranker-0A2540?style=flat-square)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-0A2540?style=flat-square&logo=huggingface&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-0A2540?style=flat-square&logo=ollama&logoColor=white)
-
-**Backend & Infra**
-
-![Backend](https://skillicons.dev/icons?i=fastapi,nodejs,express,docker,redis,postgres,supabase&theme=dark)
-
-**Frontend & Mobile**
-
-![Frontend](https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,flutter,dart&theme=dark)
-
-**Design**
-
-![Design](https://skillicons.dev/icons?i=figma,ps,ai,ae,pr&theme=dark)
-
-### GitHub
-
-<div align="center">
-
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=Ikrar06&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&hide=contribs" alt="GitHub Stats"/>
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ikrar06&layout=compact&theme=tokyonight&hide_border=true&langs_count=7" alt="Top Languages"/>
-
-</div>
-
-<br/>
-
-<div align="center"><sub>Open to Data Science / ML internships and research collaborations.</sub></div>
+Open to full-time AI/ML roles, internships, freelance work, and research.
