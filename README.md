@@ -1,31 +1,59 @@
-# Ikrar Gempur Tirani
+<a href="https://ikrar.dev">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
+    <img src="assets/hero.svg" width="100%" alt="Ikrar Gempur Tirani, AI Engineer. Building AI that works outside the notebook. From data and training to deployment.">
+  </picture>
+</a>
 
-AI Engineer who takes work from data and training to a deployed product.<br>
-Part-time at Pokja AI, LTDKA Universitas Hasanuddin, and final-year Informatics Engineering student in Makassar, Indonesia.
+I build the model and the product around it. Part-time AI Engineer at Pokja AI, LTDKA Universitas Hasanuddin, and final-year Informatics Engineering student in Makassar, Indonesia.
 
-[Portfolio](https://ikrar.dev) · [LinkedIn](https://www.linkedin.com/in/ikrargempurtirani/) · [Hugging Face](https://huggingface.co/ikrarrr) · [Email](mailto:ikrargempurtrn@gmail.com)
+**[ikrar.dev](https://ikrar.dev)** &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/ikrargempurtirani/) &nbsp;&nbsp; [Hugging Face](https://huggingface.co/ikrarrr) &nbsp;&nbsp; [Email](mailto:ikrargempurtrn@gmail.com)
 
-### Now
+## Selected work
 
-- **University academic assistant.** Answers questions from institutional documents, many of them scanned. Three-tier OCR, Qdrant, BGE reranking, and Qwen3-VL-8B on vLLM, behind a six-layer safety and routing pipeline. In development.
-- **[Sulo](https://github.com/Ikrar06/sulo).** Study companion for Universitas Hasanuddin students, on Chrome, Edge, Android, and iPhone.<br>
-  ![Sulo downloads](https://img.shields.io/github/downloads/Ikrar06/sulo/total?style=flat-square&label=downloads&color=ff5a2a)
+<a href="https://ikrar.dev/project/sulo">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/sulo-mobile.svg">
+    <img src="assets/sulo.svg" width="100%" alt="Sulo, a study companion for Hasanuddin University students. One shared core runs a browser extension, an Android app, and an iPhone app, and student data never leaves the device.">
+  </picture>
+</a>
 
-### Selected work
+1,300+ downloads in its first three weeks, rated 4.7 out of 5 for helpfulness by 18 students. &nbsp; [Code](https://github.com/Ikrar06/sulo) &nbsp; [Website](https://sulo.ikrar.dev)
 
-| Project | What it does | Built with |
-|---|---|---|
-| [Sulo](https://github.com/Ikrar06/sulo) | Tasks, deadlines, attendance, and the academic calendar in one place. One shared core, three apps. | TypeScript, React, Capacitor, Kotlin, Swift |
-| [NYC 311 pattern mining](https://github.com/Ikrar06/nyc-311-data-mining) | Finds complaints that cluster in the same building across 21.3M records, checked against 11M housing violations. | Python, Polars, FP-Growth, scikit-learn |
-| [agent-hub](https://github.com/Ikrar06/agent-hub) | Multi-agent coding pipeline on local models. Each run works in its own Git worktree and stops at gates for a person. | Node.js, OpenCode, llama.cpp, VS Code |
-| [Fake review simulation](https://github.com/Ikrar06/fake-review-abm-llm) | Measures how fake reviews move shoppers, using LLM personas in an agent-based market. | MESA, Llama 3.1 8B |
-| [Smartfarm Tonasa](https://github.com/Ikrar06/smartfarm-tonasa) | Greenhouse monitoring that gives recommendations with their reasons. | Python, React, Supabase, ESP32 |
-| [Self-driving car](https://github.com/Ikrar06/self-driving-car-rl) | DQN and PPO agents learning side by side on tracks you draw. | PyTorch, Pygame |
+<br>
 
-### Tools I use most
+<a href="https://ikrar.dev/project/pokja-ai-rag-assistant">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/assistant-mobile.svg">
+    <img src="assets/assistant.svg" width="100%" alt="Academic assistant for Universitas Hasanuddin, in development. A six-layer safety and routing pipeline sits in front of every answer.">
+  </picture>
+</a>
 
-**AI and data** Python, PyTorch, Hugging Face, vLLM, LlamaIndex, Qdrant, Polars, scikit-learn<br>
-**Product** TypeScript, Next.js, React, FastAPI, PostgreSQL, Redis, Docker<br>
-**Design** Figma, Illustrator, Photoshop, After Effects
+Answers from the university's own documents, many of them scanned. Three-tier OCR, retrieval with reranking, and Qwen3-VL-8B served with vLLM on one GPU.
 
-Open to full-time AI/ML roles, internships, freelance work, and research.
+<br>
+
+<a href="https://ikrar.dev/project/nyc-311-data-mining">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/nyc-311-mobile.svg">
+    <img src="assets/nyc-311.svg" width="100%" alt="NYC 311 pattern mining on 21.3 million records. Buildings with the full six-complaint pattern had 12 to 44 times more verified violations.">
+  </picture>
+</a>
+
+Mined from complaints alone, then checked against the city's housing violation records. &nbsp; [Code](https://github.com/Ikrar06/nyc-311-data-mining)
+
+## More work
+
+| Project | What it does |
+|:--|:--|
+| **[agent-hub](https://github.com/Ikrar06/agent-hub)** | A multi-agent coding pipeline on local models. Each run works in its own Git worktree and waits at gates for a person. |
+| **[Fake review simulation](https://github.com/Ikrar06/fake-review-abm-llm)** | How much fake reviews move shoppers, measured with LLM personas in an agent-based market. |
+| **[Smartfarm Tonasa](https://github.com/Ikrar06/smartfarm-tonasa)** | Greenhouse sensor readings become recommendations that state their reasons. |
+| **[Self-driving car](https://github.com/Ikrar06/self-driving-car-rl)** | DQN and PPO agents learn side by side on tracks you draw yourself. |
+
+## Tools
+
+**Data and models** &nbsp; Python, Polars, scikit-learn, PyTorch, Hugging Face, Qdrant, vLLM<br>
+**Product** &nbsp; TypeScript, React, Next.js, FastAPI, PostgreSQL, Docker
+
+Open to full-time AI/ML roles, internships, freelance work, and research. Write to [ikrargempurtrn@gmail.com](mailto:ikrargempurtrn@gmail.com).
