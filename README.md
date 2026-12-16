@@ -56,4 +56,9 @@ Mined from complaints alone, then checked against the city's housing violation r
 **Data and models** &nbsp; Python, Polars, scikit-learn, PyTorch, Hugging Face, Qdrant, vLLM<br>
 **Product** &nbsp; TypeScript, React, Next.js, FastAPI, PostgreSQL, Docker
 
-Open to full-time AI/ML roles, internships, freelance work, and research. Write to [ikrargempurtrn@gmail.com](mailto:ikrargempurtrn@gmail.com).
+<a href="mailto:ikrargempurtrn@gmail.com">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/footer-mobile.svg">
+    <img src="assets/footer.svg" width="100%" alt="Open to full-time AI/ML roles, internships, freelance work, and research. Write to ikrargempurtrn@gmail.com.">
+  </picture>
+</a>
